@@ -1,0 +1,32 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1; 
+}
+
+.footer-light {
+  background-color: #042743af;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.footer-dark {
+  background-color: #1a1a1a;
+  color: #ccc;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.footer-dark span {
+  color: #00bfff;
+}
